@@ -1,59 +1,60 @@
-<header>
+# 🎬 HTML — многостраничный сайт про кино
 
-<!--
-  <<< Author notes: Course header >>>
-  Include a 1280×640 image, course title in sentence case, and a concise description in emphasis.
-  In your repository settings: enable template repository, add your 1280×640 social image, auto delete head branches.
-  Add your open source license, GitHub uses MIT license.
--->
+<div align="center">
 
-# GitHub Pages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/hosted-GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
-_Create a site or blog from your GitHub repositories with GitHub Pages._
+</div>
 
-</header>
+Учебный проект курса HTML/CSS: **многостраничный сайт о фильмах** — каталог по жанрам с отдельными страницами, собственными стилями и постерами. Начинался как практика [GitHub Pages](https://pages.github.com/), поэтому здесь же настроен деплой статики (`.github/workflows`).
 
-<!--
-  <<< Author notes: Step 2 >>>
-  Start this step by acknowledging the previous step.
-  Define terms and link to docs.github.com.
-  Historic note: previous version checked for empty pull request, changed to the correct theme `minima`.
--->
+## 📂 Структура
 
-## Step 2: Configure your site
+| Файл | Что это |
+|---|---|
+| `indexexam.html` | Главная страница-каталог (экзаменационная версия) |
+| `action.html` | Раздел **боевиков** |
+| `comedias.html` | Раздел **комедий** |
+| `dramas.html` | Раздел **драм** |
+| `biographies.html` | Раздел **биографических фильмов** |
+| `newpage.html` | Дополнительная страница |
+| `style.css` | Общие стили каталога |
+| `styleact.css`, `stylecomed.css`, `styledram.css`, `stylebio.css` | Отдельные стили под каждый раздел |
+| `normalize.css` | Нормализация стилей между браузерами |
+| `newstyle.css` | Экспериментальные стили |
+| `*.jpg` | Постеры и фоновые изображения разделов |
 
-_You turned on GitHub Pages! :tada:_
+## 🎯 Что отрабатывается
 
-We'll work in a branch, `my-pages`, that I created for you to get this site looking great. :sparkle:
+- **Семантическая верстка**: структура страницы на HTML5
+- **Многостраничность**: навигация между разделами через `<a>`
+- **CSS по страницам**: отдельные таблицы стилей под каждый раздел
+- **normalize.css**: одинаковое отображение в разных браузерах
+- **Изображения и иконки**: постеры фильмов, иконки соцсетей
+- **Деплой на GitHub Pages**: сайт доступен как статика из ветки `main`
 
-Jekyll uses a file titled `_config.yml` to store settings for your site, your theme, and reusable content like your site title and GitHub handle. You can check out the `_config.yml` file on the **Code** tab of your repository.
+## 🚀 Запуск
 
-We need to use a blog-ready theme. For this activity, we will use a theme named "minima".
+Чистые HTML/CSS — достаточно открыть `indexexam.html` в браузере, сервер не нужен:
 
-### :keyboard: Activity: Configure your site
+```bash
+# либо просто открыть файл, либо:
+npx serve .
+```
 
-1. Browse to the `_config.yml` file in the `my-pages` branch.
-1. In the upper right corner, open the file editor.
-1. Add a `theme:` set to **minima** so it shows in the `_config.yml` file as below:
-   ```yml
-   theme: minima
-   ```
-1. (optional) You can modify the other configuration variables such as `title:`, `author:`, and `description:` to further customize your site.
-1. Commit your changes.
-1. (optional) Create a pull request to view all the changes you'll make throughout this course. Click the **Pull Requests** tab, click **New pull request**, set `base: main` and `compare:my-pages`.
-1. Wait about 20 seconds then refresh this page (the one you're following instructions from). [GitHub Actions](https://docs.github.com/en/actions) will automatically update to the next step.
+## 🔗 Связанные проекты
 
-<footer>
-
-<!--
-  <<< Author notes: Footer >>>
-  Add a link to get support, GitHub status page, code of conduct, license link.
--->
+| Репозиторий | Тема |
+|---|---|
+| [JS](https://github.com/ZemNyux/JS) | Курс JavaScript с индексом заданий |
+| [VSC](https://github.com/ZemNyux/VSC) | Рабочая папка уроков HTML/CSS (1–14) |
+| [Project-technomarket](https://github.com/ZemNyux/Project-technomarket) | Магазин техники на JS |
 
 ---
 
-Get help: [Post in our discussion board](https://github.com/orgs/skills/discussions/categories/github-pages) &bull; [Review the GitHub status page](https://www.githubstatus.com/)
-
-&copy; 2023 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
-</footer>
+<div align="center">
+<i>IT STEP Academy · София · Backend направление</i>
+</div>
