@@ -84,7 +84,7 @@ nav::before {
     left: -10px;
     right: -10px;
     bottom: -10px;
-    background-image: url(../assets/images/vecteezy_abstract-mesh-blur-background-with-a-wave-like-mesh-design_47162932.jpg);
+    background-image: url(vecteezy_abstract-mesh-blur-background-with-a-wave-like-mesh-design_47162932.jpg);
     background-size: cover;
     z-index: -1;
     border-radius: 3px;
@@ -120,7 +120,7 @@ nav ul li a {
     left: -10px;
     right: -10px;
     bottom: -10px;
-    background-image: url(../assets/images/vecteezy_abstract-mesh-blur-background-with-a-wave-like-mesh-design_47162932.jpg);
+    background-image: url(vecteezy_abstract-mesh-blur-background-with-a-wave-like-mesh-design_47162932.jpg);
     background-size: cover;
     z-index: -1;
     border-radius: 10px;
@@ -223,7 +223,6 @@ h1 {
     text-shadow: 1px 1px 35px rgba(190, 190, 190, 1);
     font-size: 300%;
 }
-
 
 
 
