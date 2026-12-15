@@ -14,7 +14,7 @@
 <p>
   <a href="http://indexzemnyux.atwebpages.com/15%20lesson/indexexam.html"><b>Live GitHub</b></a>
   &nbsp;&bull;&nbsp;
-  <a href="https://red-smoke-000431500.4.azurestaticapps.net/"><b>Azure Deploy Web Static</b></a>
+  <a href="https://calm-glacier-0e1b90d00.8.azurestaticapps.net/"><b>Azure Deploy Web Static</b></a>
   &nbsp;&bull;&nbsp;
 </p>
 
