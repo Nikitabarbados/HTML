@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     color: #ccc;
     font-family: Arial, sans-serif;
@@ -170,6 +174,7 @@ nav ul li a {
 .movie-list {
     display: flex;
     flex-wrap: wrap;
+    margin-left: 25%;
 }
 
 .movie {
@@ -177,7 +182,7 @@ nav ul li a {
     background: linear-gradient(90deg, rgba(28, 28, 29, 1) 7%, rgba(48, 50, 52, 0.7304248595505618) 100%, rgba(28, 28, 29, 1) 100%);
     margin: 10px;
     padding: 10px;
-    width: 30%;
+    width: calc(33.333% - 20px);
     border-radius: 5px;
     display: flex;
 }
