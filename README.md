@@ -11,6 +11,16 @@
 
 Учебный проект курса HTML/CSS: **многостраничный сайт о фильмах** — каталог по жанрам с отдельными страницами, собственными стилями и постерами. Начинался как практика [GitHub Pages](https://pages.github.com/), поэтому здесь же настроен деплой статики (`.github/workflows`).
 
+<p>
+  <a href="http://indexzemnyux.atwebpages.com/15%20lesson/indexexam.html"></a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://github.com/AlexElNX/NewBalanceStore"><b>GitHub Repository</b></a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://newbalancestoreback.onrender.com/swagger"><b>API Documentation (Swagger)</b></a>
+  &nbsp;&bull;&nbsp;
+  <a href="https://zemnyux.github.io/NewBalanceStoreBack/index.html"><b>Project Documentation (DocFX)</b></a>
+</p>
+
 ## 📂 Структура
 
 | Файл | Что это |
